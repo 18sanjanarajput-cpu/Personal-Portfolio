@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sanjana, frontend developer and B.Tech CSE (IoT) student.">
+  <title>Sanjana | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="logo" href="#home">Sanjana</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div>
+        <h1>Hello, I'm Sanjana.</h1>
+        <p class="lead">A frontend developer and B.Tech student who likes building websites, and the connected devices behind them.</p>
+        <div class="actions">
+          <a class="btn" href="#projects">View my work</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="board">
+        <button class="led" type="button" aria-pressed="false" aria-label="Toggle LED"></button>
+        <p class="status" aria-live="polite">LED is off. Tap to switch it on.</p>
+      </div>
+    </section>
+
+    <section id="about" class="split">
+      <h2>About me</h2>
+      <p>I'm pursuing a B.Tech in Computer Science and Engineering (IoT) at PIET. I enjoy learning new technologies and creating attractive, easy-to-use websites.</p>
+    </section>
+
+    <section id="skills" class="split">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Web</dt><dd>HTML, CSS, JavaScript</dd></div>
+        <div><dt>Programming</dt><dd>Java, C,c++,python</dd></div>
+        <div><dt>Hardware</dt><dd>Internet of Things</dd></div>
+      </dl>
+    </section>
+
+    <section id="projects" class="split">
+      <h2>Projects</h2>
+      <div>
+        <article class="project">
+          <h3>Image Gallery</h3>
+          <p>A responsive gallery with categories, search and favorites.</p>
+          <small>HTML, CSS, JavaScript</small>
+        </article>
+        <article class="project">
+          <h3>Calculator</h3>
+          <p>A web calculator for basic mathematical operations.</p>
+          <small>HTML, CSS, JavaScript</small>
+        </article>
+        <article class="project">
+          <h3>Portfolio Website</h3>
+          <p>A personal site showing my skills, education and projects.</p>
+          <small>HTML, CSS, JavaScript</small>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Let's work together</h2>
+      <p>Have a project or opportunity in mind? Send me a message.</p>
+      <a class="btn" href="mailto:your-email@example.com">Send email</a>
+    </section>
+  </main>
+
+  <footer>© <span id="year">2026</span> Sanjana</footer>
+  <script src="script.js"></script>
+</body>
+</html>
